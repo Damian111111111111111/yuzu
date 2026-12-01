@@ -1,0 +1,23 @@
+PARA VOS, YUZU
+================
+
+Sitio estático de una sola página. No necesita instalar nada.
+
+CÓMO ABRIRLO
+1. Descomprimí el ZIP.
+2. Abrí la carpeta "para_yuzu".
+3. Hacé doble clic en "index.html" para verlo en tu navegador.
+
+ARCHIVOS
+- index.html: contenido de la página.
+- css/styles.css: diseño, colores y animaciones.
+- js/main.js: menú móvil, barra de progreso y apariciones suaves.\n- img/recuerdo-sherwood.jpg: dibujo compartido incorporado a la sección de recuerdos.
+
+PERSONALIZACIÓN
+Podés editar los textos directamente en index.html.
+Los colores principales están al comienzo de css/styles.css, en :root.
+La página usa Google Fonts cuando hay conexión; si no, utiliza tipografías alternativas.
+
+NOTA
+No incluí reproducción automática de música. Si después querés agregar una canción,
+conviene usar un enlace autorizado o un archivo de audio propio/con permiso.
